@@ -1,8 +1,12 @@
 ![ThreeDdesign — Free CAD for 3D printing on macOS and Linux](media/drive.svg)
 
 <p align="center">
-  <strong><a href="https://github.com/michaelbrandi/ThreeDdesign-Releases/releases/download/linux-v0.1.0-preview.25/ThreeDdesign-Ubuntu-26.04-amd64-preview.25.deb">Download for Ubuntu 26.04 LTS (.deb)</a></strong>
-  &nbsp;·&nbsp; <a href="#get-threeddesign">Install</a>
+  <strong><a href="https://github.com/michaelbrandi/ThreeDdesign-Releases/releases/download/mac-v0.1.0/ThreeDdesign-arm64.dmg">Download for Mac (.dmg)</a></strong>
+  &nbsp;·&nbsp; <strong><a href="https://github.com/michaelbrandi/ThreeDdesign-Releases/releases/download/linux-v0.1.0-preview.25/ThreeDdesign-Ubuntu-26.04-amd64-preview.25.deb">Download for Ubuntu 26.04 LTS (.deb)</a></strong>
+</p>
+
+<p align="center">
+  <a href="#get-threeddesign">Install</a>
   &nbsp;·&nbsp; <a href="#in-the-workshop">Gallery</a>
   &nbsp;·&nbsp; <a href="#why-its-free">Mission</a>
   &nbsp;·&nbsp; <a href="mailto:support@adnovita.com">Contact</a>
@@ -21,11 +25,13 @@ A bracket with holes exactly 37 mm apart. A case that fits your circuit board. A
 
 ## Get ThreeDdesign
 
+**Mac** · [Download ThreeDdesign for Mac](https://github.com/michaelbrandi/ThreeDdesign-Releases/releases/download/mac-v0.1.0/ThreeDdesign-arm64.dmg) for Apple silicon running macOS 27 or later. Open the `.dmg`, drag **ThreeDdesign** into **Applications**, then open it from there. Signed by Adnovita ApS and notarized by Apple.
+
+[Mac 0.1.0 · Release notes and checksum](https://github.com/michaelbrandi/ThreeDdesign-Releases/releases/tag/mac-v0.1.0)
+
 **Linux** · [Download the Ubuntu 26.04 LTS installer](https://github.com/michaelbrandi/ThreeDdesign-Releases/releases/download/linux-v0.1.0-preview.25/ThreeDdesign-Ubuntu-26.04-amd64-preview.25.deb) for 64-bit Intel and AMD PCs. In **Downloads**, right-click the `.deb` file, choose **Open With → App Center**, then **Install**. When installation finishes, search for **ThreeDdesign** in Applications.
 
 [Linux preview 25 · Release notes, terminal instructions and checksum](https://github.com/michaelbrandi/ThreeDdesign-Releases/releases/tag/linux-v0.1.0-preview.25)
-
-**Mac** · Just around the corner. Apple has notarized the build for Apple silicon Macs running macOS 27 or later. I’ll post the download here as soon as it’s ready.
 
 **Windows** · After most of a lifetime together, Windows and I are taking a break. If you’d use ThreeDdesign on Windows, [send a request to support@adnovita.com](mailto:support@adnovita.com?subject=ThreeDdesign%20for%20Windows). Your requests will help me decide whether to build it.
 
