@@ -6,11 +6,14 @@
 </p>
 
 <p align="center">
+  <a href="https://buy.stripe.com/aFa4gzfIq1I47ulaJw3Nm00" title="Optional one-time payment via Stripe"><img src="media/support.svg" alt="Support ThreeDdesign" width="264"></a>
+</p>
+
+<p align="center">
   <a href="#get-threeddesign">Install</a>
   &nbsp;·&nbsp; <a href="#in-the-workshop">Gallery</a>
   &nbsp;·&nbsp; <a href="#why-its-free">Mission</a>
   &nbsp;·&nbsp; <a href="mailto:support@adnovita.com">Contact</a>
-  &nbsp;·&nbsp; <strong><a href="https://buy.stripe.com/aFa4gzfIq1I47ulaJw3Nm00">Support ThreeDdesign ↗</a></strong>
 </p>
 
 ## Make the part you wish came in the box.
