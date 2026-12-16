@@ -4,7 +4,8 @@
   <strong><a href="https://github.com/michaelbrandi/ThreeDdesign-Releases/releases">Releases</a></strong>
   &nbsp;·&nbsp; <a href="#in-the-workshop">Gallery</a>
   &nbsp;·&nbsp; <a href="#why-its-free">Mission</a>
-  &nbsp;·&nbsp; <a href="mailto:support@adnovita.com">Support</a>
+  &nbsp;·&nbsp; <a href="mailto:support@adnovita.com">Contact</a>
+  &nbsp;·&nbsp; <strong><a href="https://buy.stripe.com/aFa4gzfIq1I47ulaJw3Nm00">Support ThreeDdesign ↗</a></strong>
 </p>
 
 ## Make the part you wish came in the box.
@@ -42,6 +43,12 @@ A bracket with holes exactly 37 mm apart. A case that fits your circuit board. A
 Use it at home, in a classroom or in your business. Your designs are yours. You can sell your designs and prints without paying us royalties.
 
 **Your work stays private.** No account, no tracking, no automatic uploads. ThreeDdesign doesn’t collect or share your personal data, usage history or designs. Optional scripts and external AI tools you connect can send data to other services.
+
+## Support ThreeDdesign
+
+If ThreeDdesign helped you make something you’re proud of, you can support it with a one-time payment. You choose the amount. The full app stays free for personal and commercial use either way.
+
+**[Support ThreeDdesign via Stripe →](https://buy.stripe.com/aFa4gzfIq1I47ulaJw3Nm00)**
 
 ## Try it and tell me what you made
 
