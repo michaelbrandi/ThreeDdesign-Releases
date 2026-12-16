@@ -1,7 +1,8 @@
 ![ThreeDdesign — Free CAD for 3D printing on macOS and Linux](media/drive.svg)
 
 <p align="center">
-  <strong><a href="https://github.com/michaelbrandi/ThreeDdesign-Releases/releases">Releases</a></strong>
+  <strong><a href="https://github.com/michaelbrandi/ThreeDdesign-Releases/releases/download/linux-v0.1.0-preview.25/ThreeDdesign-Ubuntu-26.04-amd64-preview.25.deb">Download for Ubuntu 26.04 LTS (.deb)</a></strong>
+  &nbsp;·&nbsp; <a href="#get-threeddesign">Install</a>
   &nbsp;·&nbsp; <a href="#in-the-workshop">Gallery</a>
   &nbsp;·&nbsp; <a href="#why-its-free">Mission</a>
   &nbsp;·&nbsp; <a href="mailto:support@adnovita.com">Contact</a>
@@ -17,6 +18,16 @@ A bracket with holes exactly 37 mm apart. A case that fits your circuit board. A
 ![A solid disc turns into a six-spoke drive pulley with a grooved rim, a bored hub and a gold-coloured bushing.](media/pulley.gif)
 
 **From blank to pulley in six seconds.** In this sped-up build, a 68 mm disc gets a belt groove, a raised hub and six cutouts that form the spokes. The bushing goes in last.
+
+## Get ThreeDdesign
+
+**Linux** · [Download the Ubuntu 26.04 LTS installer](https://github.com/michaelbrandi/ThreeDdesign-Releases/releases/download/linux-v0.1.0-preview.25/ThreeDdesign-Ubuntu-26.04-amd64-preview.25.deb) for 64-bit Intel and AMD PCs. In **Downloads**, right-click the `.deb` file, choose **Open With → App Center**, then **Install**. When installation finishes, search for **ThreeDdesign** in Applications.
+
+[Linux preview 25 · Release notes, terminal instructions and checksum](https://github.com/michaelbrandi/ThreeDdesign-Releases/releases/tag/linux-v0.1.0-preview.25)
+
+**Mac** · Just around the corner. Apple has notarized the build for Apple silicon Macs running macOS 27 or later. I’ll post the download here as soon as it’s ready.
+
+**Windows** · After most of a lifetime together, Windows and I are taking a break. If you’d use ThreeDdesign on Windows, [send a request to support@adnovita.com](mailto:support@adnovita.com?subject=ThreeDdesign%20for%20Windows). Your requests will help me decide whether to build it.
 
 ## In the workshop
 
@@ -51,7 +62,5 @@ If ThreeDdesign helped you make something you’re proud of, you can support it 
 **[Support ThreeDdesign via Stripe →](https://buy.stripe.com/aFa4gzfIq1I47ulaJw3Nm00)**
 
 ## Try it and tell me what you made
-
-[GitHub Releases](https://github.com/michaelbrandi/ThreeDdesign-Releases/releases) is where I’ll post the **macOS** and **Linux** installers and their SHA-256 checksums.
 
 Send bug reports, feature requests, comments or a photo of your latest print to **[support@adnovita.com](mailto:support@adnovita.com)**. For bugs, please include your operating system, the app version and how to reproduce the problem.
